@@ -70,41 +70,41 @@ the dates are the first and last day of our changes. The full history is in the 
 | A | `src/resources/pretendard/Pretendard-Regular.subset.woff2` | 2026-11-19 | Chaeum Drive: light login result page with Pretendard, File Explorer wording and clearer Korean notifications |
 | A | `src/resources/pretendard/Pretendard-SemiBold.otf` | 2026-11-18 | Chaeum Drive: new light UI for the main window, settings, activity and account wizard |
 | M | `src/resources/theme/colored/1024-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
-| M | `src/resources/theme/colored/128-opencloud-icon-sidebar.png` | 2026-11-16 | Chaeum Drive: app icons with gold D badge, about commit link to fork |
+| M | `src/resources/theme/colored/128-opencloud-icon-sidebar.png` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
 | M | `src/resources/theme/colored/128-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/colored/150-opencloud-icon-ms.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
-| M | `src/resources/theme/colored/16-opencloud-icon-sidebar.png` | 2026-11-16 | Chaeum Drive: app icons with gold D badge, about commit link to fork |
+| M | `src/resources/theme/colored/16-opencloud-icon-sidebar.png` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
 | M | `src/resources/theme/colored/16-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/colored/24-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
-| M | `src/resources/theme/colored/256-opencloud-icon-sidebar.png` | 2026-11-16 | Chaeum Drive: app icons with gold D badge, about commit link to fork |
+| M | `src/resources/theme/colored/256-opencloud-icon-sidebar.png` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
 | M | `src/resources/theme/colored/256-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/colored/310-opencloud-icon-ms.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
-| M | `src/resources/theme/colored/32-opencloud-icon-sidebar.png` | 2026-11-16 | Chaeum Drive: app icons with gold D badge, about commit link to fork |
+| M | `src/resources/theme/colored/32-opencloud-icon-sidebar.png` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
 | M | `src/resources/theme/colored/32-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/colored/44-opencloud-icon-ms.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/colored/48-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/colored/512-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
-| M | `src/resources/theme/colored/64-opencloud-icon-sidebar.png` | 2026-11-16 | Chaeum Drive: app icons with gold D badge, about commit link to fork |
+| M | `src/resources/theme/colored/64-opencloud-icon-sidebar.png` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
 | M | `src/resources/theme/colored/64-opencloud-icon.png` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
-| M | `src/resources/theme/dark-systray/ocl-ui_error-flieder-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/dark-systray/ocl-ui_info-flieder-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/dark-systray/ocl-ui_logo-flieder.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/dark-systray/ocl-ui_offline-flieder-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/dark-systray/ocl-ui_pause-flieder-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/dark-systray/ocl-ui_sync-flieder-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/light-systray/ocl-ui_error-petrol-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/light-systray/ocl-ui_info-petrol-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/light-systray/ocl-ui_logo-petrol.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/light-systray/ocl-ui_offline-petrol-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/light-systray/ocl-ui_pause-petrol-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/light-systray/ocl-ui_sync-petrol-colour.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/mask-systray/ocl-ui_error-hex#000.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/mask-systray/ocl-ui_info-hex#000.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/mask-systray/ocl-ui_logo-hex#000.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/mask-systray/ocl-ui_offline-hex#000.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/mask-systray/ocl-ui_pause-hex#000.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/mask-systray/ocl-ui_sync-hex#000.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| M | `src/resources/theme/universal/opencloud-icon-sidebar.svg` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
+| M | `src/resources/theme/dark-systray/ocl-ui_error-flieder-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/dark-systray/ocl-ui_info-flieder-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/dark-systray/ocl-ui_logo-flieder.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/dark-systray/ocl-ui_offline-flieder-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/dark-systray/ocl-ui_pause-flieder-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/dark-systray/ocl-ui_sync-flieder-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/light-systray/ocl-ui_error-petrol-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/light-systray/ocl-ui_info-petrol-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/light-systray/ocl-ui_logo-petrol.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/light-systray/ocl-ui_offline-petrol-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/light-systray/ocl-ui_pause-petrol-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/light-systray/ocl-ui_sync-petrol-colour.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/mask-systray/ocl-ui_error-hex#000.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/mask-systray/ocl-ui_info-hex#000.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/mask-systray/ocl-ui_logo-hex#000.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/mask-systray/ocl-ui_offline-hex#000.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/mask-systray/ocl-ui_pause-hex#000.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/mask-systray/ocl-ui_sync-hex#000.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
+| M | `src/resources/theme/universal/opencloud-icon-sidebar.svg` | 2026-11-16 to 2026-11-29 | Chaeum Drive: tray and Explorer sidebar icons as a gold rounded square with D, no company logo |
 | M | `src/resources/theme/universal/opencloud-icon.svg` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/theme/universal/sync-exclude.lst` | 2026-11-24 | Sync: leave the server's search-text folder 서류함/_text out of PC sync |
 | M | `src/resources/theme/universal/wizard_logo.svg` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
