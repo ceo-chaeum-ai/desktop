@@ -12,6 +12,7 @@ the dates are the first and last day of our changes. The full history is in the 
 | M | `.craft.ini` | 2026-11-18 to 2026-11-19 | CI: skip msys pacman dev-utils pulled in by craft virtual/base on Windows |
 | M | `.craft.shelf` | 2026-11-16 to 2026-11-18 | Craft: 7zip-base 26.06 and snoretoast 0.9.3, the pinned versions were removed from the KDE blueprints |
 | A | `.github/workflows/chaeum-windows.yml` | 2026-11-16 to 2026-11-18 | CI: Store MSIX package and test-signed copy for Chaeum Drive |
+| M | `admin/theme_patcher.py` | 2026-11-30 | MSIX: unplated taskbar and Start icons, so Windows does not fill the corners with the accent colour |
 | M | `CMakeLists.txt` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
 | A | `chaeum.json` | 2026-11-16 to 2026-11-18 | Chaeum Drive: grey icon tint and dialog buttons without icons |
 | M | `cmake/modules/version.rc.in` | 2026-11-16 to 2026-11-21 | Windows version info: show the Korean product name in Task Manager and file properties |

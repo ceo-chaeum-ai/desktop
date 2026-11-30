@@ -197,6 +197,15 @@ class Patcher(object):
             newIcon = iconDir / f"{size}-opencloud-icon-ms.png"
             print(f"Writing {newIcon} ({size}x{size})")
             Patcher.writeData(self.resizedApplicationIcon((size, size)), newIcon)
+        # Modified by ChaeumAI Inc. on 2026-11-30: without unplated target-size variants Windows draws the
+        # taskbar and Start icon on a plate, and with BackgroundColor="transparent" the plate takes the accent
+        # colour, so the rounded icon showed coloured corners. The packager indexes these in resources.pri.
+        for size in [16, 20, 24, 30, 32, 36, 40, 48, 60, 64, 72, 80, 96, 256]:
+            data = self.resizedApplicationIcon((size, size))
+            for form in ["unplated", "lightunplated"]:
+                newIcon = iconDir / f"44-opencloud-icon-ms.targetsize-{size}_altform-{form}.png"
+                print(f"Writing {newIcon} ({size}x{size})")
+                Patcher.writeData(data, newIcon)
 
     def patchMacIcons(self):
         iconDir = self.bundleRoot / "Contents/Resources"
