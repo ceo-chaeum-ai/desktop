@@ -55,12 +55,12 @@
     <message>
         <location filename="../src/gui/newwizard/pages/accountconfiguredwizardpage.ui" line="147"/>
         <source>Synchronize all existing spaces</source>
-        <translation>지금 있는 스페이스 모두 동기화</translation>
+        <translation>드라이브 바로 동기화</translation>
     </message>
     <message>
         <location filename="../src/gui/newwizard/pages/accountconfiguredwizardpage.ui" line="157"/>
         <source>After completing this wizard, you can set up folder synchronization manually.</source>
-        <translation>마법사를 마친 뒤 앱 창의 「스페이스 추가」로 하나씩 연결할 수 있습니다.</translation>
+        <translation>마법사를 마친 뒤 앱 창의 「드라이브 추가」로 연결할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/gui/newwizard/pages/accountconfiguredwizardpage.ui" line="160"/>
@@ -220,7 +220,7 @@ File synchronization desktop utility.</source>
     <message>
         <location filename="../src/gui/qml/FolderDelegate.qml" line="127"/>
         <source>Spaces</source>
-        <translation>스페이스</translation>
+        <translation>드라이브</translation>
     </message>
     <message>
         <location filename="../src/gui/qml/FolderDelegate.qml" line="134"/>
@@ -285,7 +285,7 @@ File synchronization desktop utility.</source>
     <message>
         <location filename="../src/gui/qml/FolderDelegate.qml" line="586"/>
         <source>Remove Space</source>
-        <translation>스페이스 제거</translation>
+        <translation>드라이브 제거</translation>
     </message>
     <message>
         <location filename="../src/gui/qml/FolderDelegate.qml" line="488"/>
@@ -296,7 +296,7 @@ File synchronization desktop utility.</source>
     <message>
         <location filename="../src/gui/qml/FolderDelegate.qml" line="230"/>
         <source>Add Space</source>
-        <translation>스페이스 추가</translation>
+        <translation>드라이브 추가</translation>
     </message>
 </context>
 <context>
@@ -398,17 +398,17 @@ File synchronization desktop utility.</source>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="20"/>
         <source>Select a local folder to synchronize your Spaces to:</source>
-        <translation>스페이스를 동기화할 로컬 폴더를 선택하세요:</translation>
+        <translation>드라이브를 동기화할 PC 폴더를 선택하세요:</translation>
     </message>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="32"/>
         <source>Enter the path to the Spaces root folder. This folder will contain all your synchronized Spaces.</source>
-        <translation>스페이스 루트 폴더 경로를 입력하세요. 동기화하는 스페이스가 모두 이 폴더에 들어갑니다.</translation>
+        <translation>채움드라이브 폴더 경로를 입력하세요. 동기화하는 드라이브가 모두 이 폴더에 들어갑니다.</translation>
     </message>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="39"/>
         <source>Click to select the Spaces root folder.</source>
-        <translation>스페이스 루트 폴더를 선택하려면 누르세요.</translation>
+        <translation>채움드라이브 폴더를 선택하려면 누르세요.</translation>
     </message>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="42"/>
@@ -605,17 +605,17 @@ File synchronization desktop utility.</source>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="197"/>
         <source>Confirm removal of Space</source>
-        <translation>스페이스 제거 확인</translation>
+        <translation>드라이브 제거 확인</translation>
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="198"/>
         <source>&lt;p&gt;Do you really want to stop syncing the Space »%1«?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Note:&lt;/b&gt; This will &lt;b&gt;not&lt;/b&gt; delete any files.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;「%1」 스페이스의 동기화를 멈출까요?&lt;/p&gt;&lt;p&gt;PC의 파일은 지우지 않습니다.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;「%1」 드라이브의 동기화를 멈출까요?&lt;/p&gt;&lt;p&gt;PC의 파일은 지우지 않습니다.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="203"/>
         <source>Remove Space</source>
-        <translation>스페이스 제거</translation>
+        <translation>드라이브 제거</translation>
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="240"/>
@@ -1254,7 +1254,7 @@ This means that the synchronization client might not upload local changes immedi
         <location filename="../src/gui/folderwizard/folderwizard.cpp" line="131"/>
         <location filename="../src/gui/folderwizard/folderwizard.cpp" line="133"/>
         <source>Add Space</source>
-        <translation>스페이스 추가</translation>
+        <translation>드라이브 추가</translation>
     </message>
 </context>
 <context>
@@ -1262,7 +1262,7 @@ This means that the synchronization client might not upload local changes immedi
     <message>
         <location filename="../src/gui/folderwizard/folderwizardlocalpath.cpp" line="103"/>
         <source>Select the Spaces root folder</source>
-        <translation>스페이스 루트 폴더 선택</translation>
+        <translation>채움드라이브 폴더 선택</translation>
     </message>
 </context>
 <context>
@@ -2051,7 +2051,7 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/libsync/discovery.cpp" line="1232"/>
         <source>This Space is currently unavailable</source>
-        <translation>이 스페이스는 현재 사용할 수 없습니다</translation>
+        <translation>이 드라이브는 지금 사용할 수 없습니다</translation>
     </message>
 </context>
 <context>
@@ -2668,7 +2668,7 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/libsync/syncengine.cpp" line="775"/>
         <source>Space quota exceeded. Please contact the Administrator of this space.</source>
-        <translation>스페이스 용량을 넘었습니다. 이 스페이스 관리자에게 문의하세요.</translation>
+        <translation>드라이브 용량을 넘었습니다. 관리자에게 문의하세요.</translation>
     </message>
     <message>
         <location filename="../src/libsync/syncengine.cpp" line="266"/>
@@ -2739,7 +2739,7 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/gui/systray.cpp" line="187"/>
         <source>Space »%1«: %2</source>
-        <translation>스페이스 »%1«: %2</translation>
+        <translation>드라이브 »%1«: %2</translation>
     </message>
     <message>
         <location filename="../src/gui/systray.cpp" line="199"/>
@@ -2950,7 +2950,7 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/gui/newwizard/pages/accountconfiguredwizardpage.cpp" line="84"/>
         <source>Spaces</source>
-        <translation>스페이스</translation>
+        <translation>드라이브</translation>
     </message>
     <message>
         <location filename="../src/gui/newwizard/pages/accountconfiguredwizardpage.cpp" line="85"/>
@@ -3244,12 +3244,12 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/gui/folderwizard/spacespage.ui" line="17"/>
         <source>Choose a Space to sync</source>
-        <translation>동기화할 스페이스 선택</translation>
+        <translation>동기화할 드라이브 선택</translation>
     </message>
     <message>
         <location filename="../src/gui/folderwizard/spacespage.ui" line="33"/>
         <source>Spaces list</source>
-        <translation>스페이스 목록</translation>
+        <translation>드라이브 목록</translation>
     </message>
 </context>
 <context>
@@ -3257,7 +3257,7 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/gui/spaces/qml/SpacesView.qml" line="31"/>
         <source>Spaces</source>
-        <translation>스페이스</translation>
+        <translation>드라이브</translation>
     </message>
 </context>
 <context>

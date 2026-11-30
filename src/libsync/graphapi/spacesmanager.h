@@ -1,3 +1,4 @@
+// Modified by ChaeumAI Inc. (2026-12-01) for Chaeum Drive. See CHAEUM-CHANGES.md.
 /*
  * Copyright (C) by Hannah von Reth <hannah.vonreth@owncloud.com>
  *
@@ -42,6 +43,13 @@ namespace GraphApi {
         Space *space(const QString &id) const;
 
         QVector<Space *> spaces() const;
+
+        /**
+         * Chaeum Drive: the spaces the app offers to sync and counts.
+         * When the account is a member of an organisation (project) space, only the enabled project spaces;
+         * the personal space and the shares space are left out. Otherwise all enabled spaces.
+         */
+        QVector<Space *> syncableSpaces() const;
 
         Account *account() const;
 

@@ -1,3 +1,4 @@
+// Modified by ChaeumAI Inc. (2026-12-01) for Chaeum Drive. See CHAEUM-CHANGES.md.
 /*
  * Copyright (C) by Duncan Mac-Vicar P. <duncan@kde.org>
  * Copyright (C) by Klaas Freitag <freitag@owncloud.com>
@@ -77,9 +78,8 @@ void setUpInitialSyncFolder(AccountStatePtr accountStatePtr, bool useVfs)
     QObject::connect(
         accountStatePtr->account()->spacesManager(), &GraphApi::SpacesManager::ready, accountStatePtr,
         [accountStatePtr, addFolder, finalize] {
-            auto spaces = accountStatePtr->account()->spacesManager()->spaces();
-            // we do not want to set up folder sync connections for disabled spaces (#10173)
-            spaces.erase(std::remove_if(spaces.begin(), spaces.end(), [](auto *space) { return space->disabled(); }), spaces.end());
+            // only enabled spaces (#10173); Chaeum Drive: only the organisation space when there is one
+            const auto spaces = accountStatePtr->account()->spacesManager()->syncableSpaces();
 
             if (!spaces.isEmpty()) {
                 const QString localDir(accountStatePtr->account()->defaultSyncRoot());

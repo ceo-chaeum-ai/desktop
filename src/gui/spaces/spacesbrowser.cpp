@@ -1,4 +1,5 @@
-﻿/*
+﻿// Modified by ChaeumAI Inc. (2026-12-01) for Chaeum Drive. See CHAEUM-CHANGES.md.
+/*
  * Copyright (C) by Hannah von Reth <hannah.vonreth@owncloud.com>
  *
  * This program is free software; you can redistribute it and/or modify
@@ -18,8 +19,10 @@
 
 #include "gui/accountmanager.h"
 #include "gui/spaces/spaceimageprovider.h"
+#include "libsync/graphapi/spacesmanager.h"
 
 #include <QMenu>
+#include <QPointer>
 #include <QQmlContext>
 #include <QSortFilterProxyModel>
 
@@ -29,12 +32,20 @@ using namespace OCC::Spaces;
 namespace {
 class SpaceFilter : public QSortFilterProxyModel
 {
+public:
     using QSortFilterProxyModel::QSortFilterProxyModel;
+
+    QPointer<GraphApi::SpacesManager> manager;
 
     bool filterAcceptsRow(int sourceRow, const QModelIndex &sourceParent) const override
     {
         auto index = sourceModel()->index(sourceRow, 0, sourceParent);
-        return index.data(static_cast<int>(SpacesModel::Roles::Enabled)).toBool() && !index.data(static_cast<int>(SpacesModel::Roles::IsSynced)).toBool();
+        if (!index.data(static_cast<int>(SpacesModel::Roles::Enabled)).toBool() || index.data(static_cast<int>(SpacesModel::Roles::IsSynced)).toBool()) {
+            return false;
+        }
+        // Chaeum Drive: offer only the spaces the app syncs (the organisation space when there is one)
+        auto *space = index.data(static_cast<int>(SpacesModel::Roles::Space)).value<GraphApi::Space *>();
+        return !manager || !space || manager->syncableSpaces().contains(space);
     }
 };
 }
@@ -61,6 +72,8 @@ void SpacesBrowser::setAccount(OCC::AccountPtr acc)
 {
     _acc = acc;
     if (acc) {
+        // set before the model resets, so the filter sees it on the first pass
+        static_cast<SpaceFilter *>(_sortModel)->manager = acc->spacesManager();
         _model->setSpacesManager(acc->spacesManager());
         ui->quickWidget->engine()->addImageProvider(QStringLiteral("space"), new Spaces::SpaceImageProvider(acc));
     }

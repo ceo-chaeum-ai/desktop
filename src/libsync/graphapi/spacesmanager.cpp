@@ -1,3 +1,4 @@
+// Modified by ChaeumAI Inc. (2026-12-01) for Chaeum Drive. See CHAEUM-CHANGES.md.
 /*
  * Copyright (C) by Hannah von Reth <hannah.vonreth@owncloud.com>
  *
@@ -107,6 +108,22 @@ Account *SpacesManager::account() const
 QVector<Space *> SpacesManager::spaces() const
 {
     return {_spacesMap.begin(), _spacesMap.end()};
+}
+
+QVector<Space *> SpacesManager::syncableSpaces() const
+{
+    QVector<Space *> enabled;
+    QVector<Space *> projects;
+    for (auto *space : _spacesMap) {
+        if (space->disabled()) {
+            continue;
+        }
+        enabled.append(space);
+        if (space->drive().getDriveType() == QLatin1String("project")) {
+            projects.append(space);
+        }
+    }
+    return projects.isEmpty() ? enabled : projects;
 }
 
 void SpacesManager::checkReady()

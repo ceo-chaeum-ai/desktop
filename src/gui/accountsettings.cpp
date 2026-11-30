@@ -1,3 +1,4 @@
+// Modified by ChaeumAI Inc. (2026-12-01) for Chaeum Drive. See CHAEUM-CHANGES.md.
 /*
  * Copyright (C) by Daniel Molkentin <danimo@owncloud.com>
  *
@@ -379,9 +380,11 @@ void AccountSettings::slotAccountStateChanged()
 
 void AccountSettings::slotSpacesUpdated()
 {
-    const uint64_t enabledSpaces = std::ranges::count_if(accountsState()->account()->spacesManager()->spaces(), [](const auto *s) { return !s->disabled(); });
-    const uint64_t syncedSpaces = std::ranges::count_if(
-        FolderMan::instance()->folders(), [this](const auto *f) { return f->accountState() == accountsState() && f->space() && !f->space()->disabled(); });
+    // Chaeum Drive: count only the spaces the app syncs (the organisation space when there is one)
+    const auto syncable = accountsState()->account()->spacesManager()->syncableSpaces();
+    const uint64_t enabledSpaces = syncable.size();
+    const uint64_t syncedSpaces = std::ranges::count_if(FolderMan::instance()->folders(),
+        [this, &syncable](const auto *f) { return f->accountState() == accountsState() && f->space() && syncable.contains(f->space()); });
     const auto unsyncedSpaces = enabledSpaces - syncedSpaces;
 
     if (_unsyncedSpaces != unsyncedSpaces) {
