@@ -10,8 +10,8 @@ the dates are the first and last day of our changes. The full history is in the 
 | | File | Changed | Last change |
 |---|---|---|---|
 | M | `.craft.ini` | 2026-11-18 to 2026-11-19 | CI: skip msys pacman dev-utils pulled in by craft virtual/base on Windows |
-| M | `.craft.shelf` | 2026-11-16 to 2026-12-15 | Craft: KDE blueprints revision with libzstd moved to Craft core, libffi 3.8.2 |
-| A | `.github/workflows/chaeum-windows.yml` | 2026-11-16 to 2026-12-15 | Korean product name is now 한채움드라이브 |
+| M | `.craft.shelf` | 2026-11-16 to 2026-12-15 | Craft: KDE blueprints revision used by the 4.1.24.0 build |
+| A | `.github/workflows/chaeum-windows.yml` | 2026-11-16 to 2026-12-15 | CI: pin Craft and the KDE blueprints to the revisions of the 4.1.24.0 build |
 | M | `admin/theme_patcher.py` | 2026-11-30 | MSIX: unplated taskbar and Start icons, so Windows does not fill the corners with the accent colour |
 | M | `CMakeLists.txt` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
 | A | `chaeum.json` | 2026-11-16 to 2026-12-15 | Korean product name is now 한채움드라이브 |

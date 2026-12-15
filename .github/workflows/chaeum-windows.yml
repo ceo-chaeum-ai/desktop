@@ -40,6 +40,27 @@ jobs:
         key: ${{ runner.os }}-chaeum-${{ github.run_id }}
         restore-keys: ${{ runner.os }}-chaeum
 
+    # 2026-12-15: Craft 는 --unshelve 때 자기 자신(craft)과 KDE blueprints 를 그날의 master 로 되돌린다. .craft.shelf 에 적은 커밋도 그때 풀린다.
+    # 두 저장소를 아래 커밋에 master 를 고정한 로컬 사본으로 바꿔 끼워, 같은 소스가 늘 같은 도구로 빌드되게 한다.
+    # 옮길 때는 둘을 함께 옮기고 .craft.shelf 의 KDE 커밋도 맞춘다.
+    - name: Pin Craft and KDE blueprints
+      run: |
+        $pins = [ordered]@{
+          'craft' = '47999a5b056574891bbab42e2ae9bdcc96693cea'
+          'craft-blueprints-kde' = '12c0494543cd042202414416ca20e9a026f7fadc'
+        }
+        $root = "${home}/craft-pin".Replace('\', '/')
+        New-Item -ItemType Directory -Force $root | Out-Null
+        foreach ($name in $pins.Keys) {
+          $bare = "$root/$name.git"
+          git clone --quiet --bare "https://github.com/KDE/$name.git" $bare
+          if ($LASTEXITCODE -ne 0) { throw "clone failed: $name" }
+          git -C $bare update-ref refs/heads/master $pins[$name]
+          if ($LASTEXITCODE -ne 0) { throw "no such revision: $name" }
+          git config --global "url.file:///${bare}.insteadOf" "https://github.com/KDE/$name.git"
+          git ls-remote "https://github.com/KDE/$name.git" refs/heads/master
+        }
+
     - name: Clone CraftMaster
       run: git clone --depth=1 https://github.com/KDE/craftmaster.git "${home}/craft/CraftMaster/CraftMaster"
 
