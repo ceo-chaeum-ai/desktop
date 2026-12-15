@@ -1,6 +1,6 @@
 THIRD-PARTY SOFTWARE NOTICES
 
-Product: 채움드라이브 (ChaeumDrive) for Windows
+Product: 한채움드라이브 (ChaeumDrive) for Windows
 
 This product is a modified version of OpenCloud Desktop
 (https://github.com/opencloud-eu/desktop), licensed under the GNU General

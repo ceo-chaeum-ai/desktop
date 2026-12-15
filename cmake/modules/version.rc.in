@@ -23,8 +23,8 @@ VS_VERSION_INFO VERSIONINFO
                 VALUE "LegalCopyright", "Copyright (C) 2026 ChaeumAI Inc. (modifications)\r\nCopyright (C) 2025-@MIRALL_VERSION_YEAR@ OpenCloud GmbH\r\nCopyright (C) 2014-@MIRALL_VERSION_YEAR@ ownCloud GmbH\0"
                 VALUE "FileVersion", "@MIRALL_VERSION_FULL@\0"
                 VALUE "Comments", "@MIRALL_VERSION_STRING@\0"
-                VALUE "FileDescription", "채움드라이브\0"
-                VALUE "ProductName", "채움드라이브\0"
+                VALUE "FileDescription", "한채움드라이브\0"
+                VALUE "ProductName", "한채움드라이브\0"
                 VALUE "ProductVersion", "@MIRALL_VERSION_STRING@\0"
             END
         END

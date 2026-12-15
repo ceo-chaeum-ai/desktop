@@ -403,12 +403,12 @@ File synchronization desktop utility.</source>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="32"/>
         <source>Enter the path to the Spaces root folder. This folder will contain all your synchronized Spaces.</source>
-        <translation>채움드라이브 폴더 경로를 입력하세요. 동기화하는 드라이브가 모두 이 폴더에 들어갑니다.</translation>
+        <translation>한채움드라이브 폴더 경로를 입력하세요. 동기화하는 드라이브가 모두 이 폴더에 들어갑니다.</translation>
     </message>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="39"/>
         <source>Click to select the Spaces root folder.</source>
-        <translation>채움드라이브 폴더를 선택하려면 누르세요.</translation>
+        <translation>한채움드라이브 폴더를 선택하려면 누르세요.</translation>
     </message>
     <message>
         <location filename="../src/gui/folderwizard/folderwizardsourcepage.ui" line="42"/>
@@ -1262,7 +1262,7 @@ This means that the synchronization client might not upload local changes immedi
     <message>
         <location filename="../src/gui/folderwizard/folderwizardlocalpath.cpp" line="103"/>
         <source>Select the Spaces root folder</source>
-        <translation>채움드라이브 폴더 선택</translation>
+        <translation>한채움드라이브 폴더 선택</translation>
     </message>
 </context>
 <context>
@@ -1776,7 +1776,7 @@ Note that using any logging command line options will override the settings.</so
     <message>
         <location filename="../src/libsync/creds/oauth.cpp" line="400"/>
         <source>&lt;h1&gt;Login successful&lt;/h1&gt;&lt;p&gt;You can close this window.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;로그인했습니다&lt;/h1&gt;&lt;p&gt;이 창을 닫고 채움드라이브로 돌아가세요.&lt;/p&gt;</translation>
+        <translation>&lt;h1&gt;로그인했습니다&lt;/h1&gt;&lt;p&gt;이 창을 닫고 한채움드라이브로 돌아가세요.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/libsync/creds/oauth.cpp" line="401"/>

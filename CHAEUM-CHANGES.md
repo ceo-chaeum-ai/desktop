@@ -1,7 +1,7 @@
 # Changes by ChaeumAI Inc.
 
 This repository is a modified version of OpenCloud Desktop (https://github.com/opencloud-eu/desktop),
-distributed by ChaeumAI Inc. as Chaeum Drive (채움드라이브) under the GNU General Public License,
+distributed by ChaeumAI Inc. as Chaeum Drive (한채움드라이브) under the GNU General Public License,
 version 2 or (at your option) any later version. See COPYING.
 
 Upstream base: 0916ccc0574bfeca7c5211662287d66a55d48b32. Every file below was added (A) or changed (M) by ChaeumAI Inc.;
@@ -11,11 +11,11 @@ the dates are the first and last day of our changes. The full history is in the 
 |---|---|---|---|
 | M | `.craft.ini` | 2026-11-18 to 2026-11-19 | CI: skip msys pacman dev-utils pulled in by craft virtual/base on Windows |
 | M | `.craft.shelf` | 2026-11-16 to 2026-11-18 | Craft: 7zip-base 26.06 and snoretoast 0.9.3, the pinned versions were removed from the KDE blueprints |
-| A | `.github/workflows/chaeum-windows.yml` | 2026-11-16 to 2026-11-18 | CI: Store MSIX package and test-signed copy for Chaeum Drive |
+| A | `.github/workflows/chaeum-windows.yml` | 2026-11-16 to 2026-12-15 | Korean product name is now 한채움드라이브 |
 | M | `admin/theme_patcher.py` | 2026-11-30 | MSIX: unplated taskbar and Start icons, so Windows does not fill the corners with the accent colour |
 | M | `CMakeLists.txt` | 2026-11-16 | Chaeum Drive: tray and logo SVGs, no update check, no help link |
-| A | `chaeum.json` | 2026-11-16 to 2026-11-18 | Chaeum Drive: grey icon tint and dialog buttons without icons |
-| M | `cmake/modules/version.rc.in` | 2026-11-16 to 2026-11-21 | Windows version info: show the Korean product name in Task Manager and file properties |
+| A | `chaeum.json` | 2026-11-16 to 2026-12-15 | Korean product name is now 한채움드라이브 |
+| M | `cmake/modules/version.rc.in` | 2026-11-16 to 2026-12-15 | Korean product name is now 한채움드라이브 |
 | M | `src/gui/accountsettings.cpp` | 2026-12-01 | Shared drive: sync and offer only the organisation space when the account has one, and say drive instead of space |
 | M | `src/gui/application.cpp` | 2026-12-01 | Shared drive: sync and offer only the organisation space when the account has one, and say drive instead of space |
 | M | `src/gui/CMakeLists.txt` | 2026-11-18 | Chaeum Drive: new light UI for the main window, settings, activity and account wizard |
@@ -115,6 +115,6 @@ the dates are the first and last day of our changes. The full history is in the 
 | M | `src/resources/theme/universal/sync-exclude.lst` | 2026-11-24 | Sync: leave the server's search-text folder 서류함/_text out of PC sync |
 | M | `src/resources/theme/universal/wizard_logo.svg` | 2026-11-16 | Chaeum Drive: app icons in the new style (large D on gold, small Chaeum AI logo on a cream disc) |
 | M | `src/resources/wizard/style.qss` | 2026-11-18 | Chaeum Drive: new light UI for the main window, settings, activity and account wizard |
-| M | `translations/desktop_ko.ts` | 2026-11-18 to 2026-12-01 | Shared drive: sync and offer only the organisation space when the account has one, and say drive instead of space |
+| M | `translations/desktop_ko.ts` | 2026-11-18 to 2026-12-15 | Korean product name is now 한채움드라이브 |
 | A | `CHAEUM-CHANGES.md` | 2026-11-21 | this file |
 | A | `admin/chaeum/licenses/` | 2026-11-21 | license texts and third-party notices shipped with the package |
