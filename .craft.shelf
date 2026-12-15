@@ -1,7 +1,7 @@
-# Modified by ChaeumAI Inc. (2026-11-16 to 2026-11-18) for Chaeum Drive. See CHAEUM-CHANGES.md.
+# Modified by ChaeumAI Inc. (2026-11-16 to 2026-12-15) for Chaeum Drive. See CHAEUM-CHANGES.md.
 [General]
 version = 2
-blueprintrepositories = https://github.com/ceo-chaeum-ai/craft-blueprints-opencloud.git|ui-revamp|;https://github.com/KDE/craft-blueprints-kde.git||ee33dc34ba486d1363f4e8c17ef34c51c1dd7969
+blueprintrepositories = https://github.com/ceo-chaeum-ai/craft-blueprints-opencloud.git|ui-revamp|;https://github.com/KDE/craft-blueprints-kde.git||55f85060da1518c8c30c81dd7b205123b9b0196e
 
 [core/cacert]
 version = 2026-10-20
@@ -103,7 +103,7 @@ version = 0.98.1
 version = 1.0.8
 
 [libs/libffi]
-version = 3.8.0
+version = 3.8.2
 
 [libs/libjpeg-turbo]
 version = 3.2.0
